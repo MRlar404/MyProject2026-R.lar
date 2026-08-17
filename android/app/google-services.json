@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "1021755059947",
+    "project_id": "lar-final2",
+    "storage_bucket": "lar-final2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1021755059947:android:735c8debfb48fcf453d8ae",
+        "android_client_info": {
+          "package_name": "com.laoshop.ecommerce_lao"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBR65FcP8OEj24_4KU1KRTrOrfg-1wEq2o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1021755059947:web:875b4fcd9219400053d8ae",
+        "android_client_info": {
+          "package_name": "com.laoshop.ecommerce_lao"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDzITgzr0nBD2XMkXAYzk35Ur_ps9c91bg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

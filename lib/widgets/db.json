@@ -1,0 +1,49 @@
+{
+  "user": [
+    {
+      "user_id": "0001",
+      "name": "lar",
+      "email": "lar@email.com",
+      "avatar_url": null,
+      "id": "pazLabcmKZI"
+    }
+  ],
+  "food": [
+    {
+      "id": "001",
+      "name": "Lays",
+      "Price": "150000kip"
+    },
+    {
+      "id": "3s8ob3oP6jE",
+      "name": "ແມ້ວ",
+      "Price": "5000 kip"
+    }
+  ],
+  "Drink": [
+    {
+      "id": "001",
+      "name": "peppis",
+      "Price": "10000kip"
+    }
+  ],
+  "Appliance": [
+    {
+      "id": "001",
+      "name": "paper",
+      "Price": "10000kip"
+    }
+  ],
+  "Bill": [
+    {
+      "id": "001",
+      "Product type": "Drink and Appliance",
+      "Price included": "5000000kip",
+      "Amount": "500",
+      "createdAT": "10/5/2025",
+      "Name of sender": "MR.lar",
+      "Address": ""
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
